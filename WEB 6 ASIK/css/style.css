@@ -1,0 +1,48 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin: 16px; line-height: 1.4; color: #111; background: #f7f7fb; }
+header h1 { margin: 0 0 8px 0; font-size: 20px; }
+main { margin-top: 12px; }
+section { background: white; padding: 12px; border-radius: 8px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+.task { margin-bottom: 10px; }
+.controls { margin-top: 8px; display:flex; gap:8px; flex-wrap:wrap; }
+.box { padding: 12px; border-radius:6px; border:1px solid #ddd; background: #fff; }
+#style-box { transition: all .2s ease; width: 100%; max-width: 420px; }
+#hover-box { width: 220px; height: 80px; display:flex; align-items:center; justify-content:center; border:1px dashed #aaa; border-radius:6px; background:#fff; margin-top:8px; }
+button { padding: 8px 10px; border: none; border-radius:6px; cursor:pointer; background:#1976d2; color:white; }
+button:active { transform: translateY(1px); }
+input[type="text"], input[type="email"], input[type="password"] { padding:8px; border-radius:6px; border:1px solid #ccc; margin-top:6px; }
+ul { margin-top:8px; padding-left: 18px; }
+li.completed { text-decoration: line-through; color: #666; }
+.error { color: #b00020; margin-top:8px; }
+footer { margin-top:12px; font-size: 13px; color: #555; }
+
+html {
+  font-size: 20px; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+  font-size: 1.1em; 
+  padding: 12px 18px; 
+  border-radius: 8px; 
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+label {
+  font-size: 1.1em;
+}
+
+div {
+  padding: 16px;
+}
